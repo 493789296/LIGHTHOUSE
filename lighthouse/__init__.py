@@ -1,0 +1,2 @@
+"""Lighthouse 应用根包。"""
+__version__ = "0.1.0"

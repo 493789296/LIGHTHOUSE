@@ -1,0 +1,30 @@
+app:
+  id: lighthouse
+  name: Lighthouse
+  env: dev
+  host: 0.0.0.0
+  port: 18302
+  log_level: INFO
+  trace_header: X-Trace-Id
+  locale: zh_CN
+  db:
+    enabled: false
+    echo: false
+    pool_size: 5
+  cache:
+    enabled: false
+  mq:
+    enabled: false
+    group_id: lighthouse
+  job:
+    enabled: false
+    xxl_enabled: false
+  auth:
+    enabled: false
+    jwt_secret: ""
+    algorithm: HS256
+    token_expire_minutes: 10080
+  rate_limit:
+    enabled: false
+    requests: 100
+    window_seconds: 60

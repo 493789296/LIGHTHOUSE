@@ -1,0 +1,5 @@
+app:
+  env: prod
+  log_level: INFO
+  db:
+    pool_size: 20

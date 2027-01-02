@@ -1,0 +1,25 @@
+# 可选基础设施：本地开发无需启动，打开数据库/缓存开关后再用 make infra-up
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: lighthouse
+      POSTGRES_PASSWORD: CHANGE_ME
+      POSTGRES_DB: lighthouse
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  kafka:
+    image: apache/kafka:3.8.0
+    ports:
+      - "9092:9092"
+
+volumes:
+  pgdata:
